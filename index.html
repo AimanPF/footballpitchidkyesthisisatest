@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ed">
+  <meta name="description" content="Find your full-size 11-a-side synthetic football pitch at Padang Bola Sintetik Presint 4, Putrajaya.">
+  <title>Sixth Side — Football, your way in Putrajaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+  <div class="topbar">Your pitch. Your people. <span>●</span> Right here in Putrajaya.</div>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Sixth Side home"><span class="brand-mark">6</span> sixth side</a>
+      <div class="nav-links">
+        <a href="#pitches">Our pitches</a>
+        <a href="#location">Find us</a>
+        <a href="#booking">Book a pitch</a>
+      </div>
+      <div class="nav-actions">
+        <a class="nav-login" href="login.php">Log in</a>
+        <a class="nav-cta" href="register.php">Register <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow">Presint 4 · Putrajaya</span>
+        <h1 id="hero-title">A good game<br>starts <em>right here.</em></h1>
+        <p>Gather your team, lace up, and get out there. Your neighbourhood's go-to synthetic pitch is ready when you are.</p>
+        <div class="hero-actions">
+          <a class="button-primary" href="#booking">Find your kick-off <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#pitches">Explore the pitches</a>
+        </div>
+        <div class="hero-meta">
+          <div class="avatar-stack" aria-hidden="true">
+            <span class="avatar">AF</span><span class="avatar">IZ</span><span class="avatar">RK</span><span class="avatar">+</span>
+          </div>
+          <span><strong>Good games, good people.</strong><br>Made for the local football crowd.</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="pitch-photo" role="img" aria-label="Football pitch ready for a game">
+          <span class="photo-tag">Open daily · 8am–12am</span>
+          <div class="photo-caption"><small>Meet you on the pitch</small><strong>All game. No fuss.</strong></div>
+        </div>
+        <div class="booking-card">
+          <span class="card-label">Your next game</span>
+          <strong>It's closer<br>than you think. <span class="card-arrow">↗</span></strong>
+          <span class="available"><i class="dot"></i> Book a slot in minutes</span>
+        </div>
+        <span class="hero-side-note">A little more football in your week</span>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Pitch highlights">
+      <div class="wrap stats-inner">
+        <div class="stat"><span class="stat-icon">⌖</span><div><strong>Presint 4</strong><span>Putrajaya, Malaysia</span></div></div>
+        <div class="stat"><span class="stat-icon">◷</span><div><strong>8am – 12am</strong><span>Every day of the week</span></div></div>
+        <div class="stat"><span class="stat-icon">⚽</span><div><strong>Full-size 11-a-side</strong><span>Room for the whole team</span></div></div>
+        <div class="stat"><span class="stat-icon">↗</span><div><strong>Easy booking</strong><span>Pick a time, play</span></div></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="pitches">
+      <div class="section-heading">
+        <div><span class="eyebrow">Made for the beautiful game</span><h2>Full pitch. Big energy.</h2></div>
+        <p>A full-size synthetic football pitch for 11-a-side matches, team training, and the games worth getting everyone together for.</p>
+      </div>
+      <div class="pitch-grid">
+        <article class="pitch-card">
+          <span class="number">01 / THE SETUP</span>
+          <h3>Room for the whole squad.</h3>
+          <p>Full-size synthetic turf · 11-a-side football</p>
+        </article>
+        <article class="pitch-card">
+          <span class="number">02 / THE SURFACE</span>
+          <span class="card-graphic" aria-hidden="true">✳</span>
+          <h3>Play your way.</h3>
+          <p>Comfortable underfoot, ready for your next match.</p>
+        </article>
+        <article class="pitch-card">
+          <span class="number">03 / YOUR TIME</span>
+          <span class="card-graphic" aria-hidden="true">◷</span>
+          <h3>After-work? Sorted.</h3>
+          <p>Daytime kickabouts and late-night fixtures, every day.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="wrap booking-layout">
+        <div class="booking-info">
+          <span class="eyebrow">Your next game is one click away</span>
+          <h2>Pick a time.<br>Bring your team.</h2>
+          <p>Choose your preferred date and kick-off time. We'll help you get your game organised.</p>
+          <div class="booking-detail"><span>✓</span> Convenient Presint 4 location</div>
+          <div class="booking-detail"><span>✓</span> Flexible daily opening hours</div>
+          <div class="booking-detail"><span>✓</span> Great games start with a booking</div>
+        </div>
+        <form class="booking-form" id="booking-form">
+          <div class="form-head"><strong>Plan your next game</strong><span>Presint 4, Putrajaya · 11-a-side</span></div>
+          <div class="field-row">
+            <div class="field"><label for="booking-date">Choose a date</label><input id="booking-date" name="date" type="date" required></div>
+            <div class="field"><label for="booking-time">Kick-off time</label><select id="booking-time" name="time" required><option value="">Select a time</option><option>8:00 AM</option><option>10:00 AM</option><option>12:00 PM</option><option>2:00 PM</option><option>4:00 PM</option><option>6:00 PM</option><option>8:00 PM</option><option>10:00 PM</option></select></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="booking-name">Your name</label><input id="booking-name" name="name" type="text" placeholder="e.g. Amir" autocomplete="name" required></div>
+            <div class="field"><label for="booking-phone">Contact number</label><input id="booking-phone" name="phone" type="tel" placeholder="+60 12 345 6789" autocomplete="tel" required></div>
+          </div>
+          <div class="form-bottom">
+            <span class="price-note"><strong>Ready when you are</strong>We'll confirm your request with you.</span>
+            <button class="button-primary submit-button" type="submit">Request a booking <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="location wrap" id="location">
+      <div class="location-inner">
+        <div class="map-panel">
+          <div id="pitch-map" class="pitch-map" role="application" aria-label="Map showing Padang Bola Sintetik Presint 4, Putrajaya"></div>
+          <p class="map-error" id="map-error" role="status" hidden>Interactive map unavailable. <a href="https://www.openstreetmap.org/?mlat=2.9096571&amp;mlon=101.6795115#map=17/2.9096571/101.6795115">View this location on OpenStreetMap</a>.</p>
+        </div>
+        <div class="location-copy">
+          <span class="eyebrow">Find your way to the pitch</span>
+          <h2>Padang Bola Sintetik Presint 4.</h2>
+          <p>Your full-size synthetic football pitch at Putrajaya Sports Arena. Tap the map marker for the location.</p>
+          <div class="address"><span>⌖</span><span><strong>Putrajaya Sports Arena</strong><br>Padang Bola Sintetik Presint 4, Putrajaya, Malaysia</span></div>
+          <div class="address"><span>◷</span><span><strong>Open every day</strong><br>8:00 AM – 12:00 AM</span></div>
+          <div class="address"><span>↗</span><span><a href="https://www.openstreetmap.org/?mlat=2.9096571&amp;mlon=101.6795115#map=17/2.9096571/101.6795115" target="_blank" rel="noopener noreferrer">Open directions in OpenStreetMap</a></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="wrap closing-inner">
+        <div><h2>Your team’s waiting. See you out there.</h2><p>Make your next game a good one at Sixth Side.</p></div>
+        <a class="button-primary" href="#booking">Book your game <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="footer-brand" href="#">sixth side</a>
+      <span>Good football, close to home. · Presint 4, Putrajaya</span>
+      <div class="footer-links"><a href="#pitches">The pitches</a><a href="#booking">Booking</a><a href="#location">Location</a></div>
+      <span>© <span id="year"></span> Sixth Side</span>
+    </div>
+  </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    (function () {
+      var dateInput = document.getElementById("booking-date");
+      var today = new Date();
+      var localDate = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+      dateInput.min = localDate;
+      document.getElementById("year").textContent = today.getFullYear();
+
+      var mapError = document.getElementById("map-error");
+      if (window.L) {
+        var pitchMap = L.map("pitch-map").setView([2.9096571, 101.6795115], 17);
+        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          maxZoom: 19,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        }).addTo(pitchMap);
+        L.marker([2.9096571, 101.6795115]).addTo(pitchMap)
+          .bindPopup("Padang Bola Sintetik Presint 4 · Putrajaya Sports Arena");
+        pitchMap.on("tileerror", function () {
+          mapError.hidden = false;
+        });
+      } else {
+        mapError.hidden = false;
+      }
+
+      document.getElementById("booking-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (!this.reportValidity()) return;
+        var data = new FormData(this);
+        var date = new Date(data.get("date") + "T00:00:00");
+        var formattedDate = new Intl.DateTimeFormat("en-MY", { day: "numeric", month: "long", year: "numeric" }).format(date);
+        var message = document.getElementById("form-message");
+        message.textContent = "Thanks, " + data.get("name") + "! Your request for " + formattedDate + " at " + data.get("time") + " is ready. Please contact the pitch to confirm availability.";
+        message.classList.add("visible");
+      });
+    }());
+  </script>
+</body>
+</html>
